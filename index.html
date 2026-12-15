@@ -27,7 +27,7 @@
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
     fbq('init','1407486681003672');
     fbq('track','PageView');
-    window.trackSecondhandClick=function(placement,intent){if(typeof window.fbq==='function')window.fbq('trackCustom','TelegramClick',{placement:placement,intent:intent,channel:'secondhand.uz',lang:'uz'});};
+    window.trackSecondhandClick=function(placement,intent){if(typeof window.fbq!=='function')return;window.fbq('trackCustom','TelegramClick',{placement:placement,intent:intent,channel:'secondhand.uz',lang:'uz'});var sent=window.__shLead;try{sent=sent||sessionStorage.getItem('sh_lead');}catch(e){}if(!sent){window.__shLead=1;try{sessionStorage.setItem('sh_lead','1');}catch(e){}window.fbq('track','Lead',{content_name:'telegram_click',placement:placement});}};
   </script>
   <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1407486681003672&ev=PageView&noscript=1" alt=""></noscript>
 </head>
